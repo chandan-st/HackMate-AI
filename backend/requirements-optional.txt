@@ -1,0 +1,5 @@
+# PostgreSQL driver (only if DATABASE_URL points at Postgres)
+psycopg2-binary==2.9.10
+# Real semantic embeddings for RAG (pulls in PyTorch, ~2 GB).
+# Without it HackMate uses a lightweight hashing embedder.
+sentence-transformers==3.3.1
