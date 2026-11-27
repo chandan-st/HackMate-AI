@@ -14,7 +14,7 @@ class Settings:
     JWT_SECRET: str = os.getenv("JWT_SECRET", "dev-secret-change-me")
     JWT_EXPIRE_MINUTES: int = int(os.getenv("JWT_EXPIRE_MINUTES", "4320"))
 
-    LLM_API_KEY: str = os.getenv("LLM_API_KEY", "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")
+    LLM_API_KEY: str = os.getenv("LLM_API_KEY", "")
     LLM_BASE_URL: str = os.getenv("LLM_BASE_URL", "https://api.groq.com/openai/v1")
     LLM_MODEL: str = os.getenv("LLM_MODEL", "llama-3.3-70b-versatile")
 
